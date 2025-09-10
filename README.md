@@ -29,11 +29,11 @@ A comprehensive Python application that obfuscates Python files using PyArmor wi
 
 ### 1. GUI Interface
 
-**File**: `ofsify_python_scripts.py`
+**File**: `obfuscate_gui.py`
 
 Launch the GUI application:
 ```bash
-python ofsify_python_scripts.py
+python obfuscate_gui.py
 ```
 
 **GUI Features**:
